@@ -96,3 +96,22 @@
 .quote p { position: relative; z-index: 1; }
 @media (max-width: 900px) { .session-steps { margin: 0 24px 75px; padding: 40px 28px; } .session-steps > div:last-child { grid-template-columns: 1fr; gap: 8px; } .mobile-enquire--visible { display: flex; opacity: 1; transform: translateY(0); } }
 @media (max-width: 580px) { .hero h1 { font-size: 44px; line-height: 1.02; letter-spacing: -1.3px; } .intro h1 { font-size: 44px; } .hero-image::after, .photo::after, .round-img { content: ''; } .session-steps { margin: 0 16px 68px; padding: 34px 22px; } .session-steps h2 { font-size: 39px; } .session-steps article { padding-left: 18px; } .certificate-lightbox { padding: 14px; } }
+
+/* Keep the certificate viewer independent from normal page stacking and viewport scroll. */
+.app main:has(.certificate-lightbox) { z-index: 50 !important; }
+.certificate-lightbox { z-index: 100; overflow: hidden; padding: 16px; }
+.certificate-lightbox__content { display: grid; grid-template-rows: minmax(0, 1fr) auto; width: max-content; max-width: min(94vw, 920px); max-height: calc(100dvh - 32px); overflow: hidden; padding: 10px; }
+.certificate-lightbox__content img { width: auto; max-width: 100%; max-height: calc(100dvh - 94px); }
+.certificate-lightbox__content--national { width: min(94vw, 920px); }
+.certificate-lightbox__content--national img { width: 100%; }
+.certificate-card--national { grid-column: span 2; }
+.certificate-card--national > .certificate-open { display: flex; min-height: 170px; align-items: center; justify-content: center; padding: 28px; background: #f6f0e4; }
+.certificate-card--national img { width: min(100%, 760px); height: auto; padding: 0; object-fit: contain; }
+@media (max-width: 580px) {
+  .certificate-lightbox { padding: 12px; }
+  .certificate-lightbox__content { max-height: calc(100dvh - 24px); padding: 8px; }
+  .certificate-lightbox__content img { max-height: calc(100dvh - 82px); }
+  .certificate-close { top: 8px; right: 8px; }
+  .certificate-card--national { grid-column: span 1; }
+  .certificate-card--national > .certificate-open { min-height: 130px; padding: 18px; }
+}
