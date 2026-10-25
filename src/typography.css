@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600;6..12,700;6..12,800&display=swap');
+
+:root {
+  --body-font: 'Nunito Sans', Arial, sans-serif;
+  --quiet-serif: 'Cormorant Garamond', Georgia, serif;
+}
+
+body {
+  font-family: var(--body-font);
+  font-weight: 500;
+  letter-spacing: .01em;
+  line-height: 1.72;
+}
+
+nav a,
+footer a,
+.nav-cta,
+.button,
+.eyebrow,
+.card p,
+.card span,
+.text-link,
+.stats small,
+.credentials p,
+.credentials h3,
+.certificate-grid span,
+.certificate-grid figcaption a,
+.gallery-item span,
+input,
+select,
+textarea {
+  font-family: var(--body-font);
+}
+
+h3,
+.card h3,
+.principles h3,
+.credentials h3,
+.certificate-grid strong {
+  font-family: var(--quiet-serif);
+  font-size: 1.35em;
+  font-weight: 700;
+  letter-spacing: -.015em;
+}
+
+.quote p,
+.global-credentials h2 {
+  font-family: var(--quiet-serif);
+  font-weight: 600;
+  letter-spacing: -.02em;
+}

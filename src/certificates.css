@@ -56,3 +56,43 @@
   header nav.open a:last-child { border-bottom: 0; }
   .menu { position: relative; z-index: 31; }
 }
+
+/* Refinement pass: calmer hierarchy, controlled photography, and conversion details. */
+.card { position: relative; }
+.card img { object-position: center; }
+.card:nth-child(1) img { object-position: 50% 48%; }
+.card:nth-child(2) img { object-position: 48% 48%; }
+.card:nth-child(3) img { object-position: 50% 47%; }
+.card:nth-child(4) img { object-position: 50% 38%; }
+.card div { position: relative; }
+.card div::before { display: block; margin: -3px 0 5px; color: var(--t); font-size: 10px; font-weight: 800; letter-spacing: 1.25px; text-transform: uppercase; }
+.card:nth-child(1) div::before { content: 'One-to-one'; }
+.card:nth-child(2) div::before { content: 'Community practice'; }
+.card:nth-child(3) div::before { content: 'Workplace wellbeing'; }
+.card:nth-child(4) div::before { content: 'Thoughtful care'; }
+.card h3 { margin-top: 2px; }
+.gallery-toggle { display: flex; align-items: center; gap: 7px; margin: 26px auto 0; padding: 10px 2px; border: 0; border-bottom: 1px solid var(--d); background: transparent; color: var(--d); font: 700 13px var(--body-font, sans-serif); cursor: pointer; }
+.certificate-open { display: block; width: 100%; padding: 0; border: 0; background: #eaf1eb; cursor: zoom-in; }
+.certificate-text-button { display: inline-flex; align-items: center; gap: 6px; width: max-content; margin-top: 9px; padding: 0; border: 0; background: transparent; color: var(--d); font: 700 13px var(--body-font, sans-serif); cursor: pointer; }
+.certificate-lightbox { position: fixed; z-index: 80; inset: 0; display: grid; place-items: center; padding: 24px; background: rgba(10, 32, 34, .82); }
+.certificate-lightbox__content { position: relative; max-width: min(92vw, 820px); max-height: 92vh; padding: 12px; background: #f7f5ef; box-shadow: 0 24px 70px rgba(0, 0, 0, .35); }
+.certificate-lightbox__content img { display: block; width: auto; max-width: 100%; max-height: calc(92vh - 70px); object-fit: contain; }
+.certificate-lightbox__content p { margin: 10px 5px 2px; color: var(--d); font-size: 13px; font-weight: 700; }
+.certificate-close { position: absolute; top: -15px; right: -15px; display: grid; width: 37px; height: 37px; place-items: center; border: 0; border-radius: 50%; background: var(--d); color: #fff; cursor: pointer; }
+.session-steps { max-width: 1170px; margin: 0 auto 105px; padding: 56px; background: #eaf1eb; text-align: center; }
+.session-steps h2 { font-size: 46px; }
+.session-steps > div:last-child { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 35px; text-align: left; }
+.session-steps article { position: relative; padding: 18px 18px 16px 25px; border-left: 1px solid var(--g); }
+.session-steps span { color: var(--g); font-size: 12px; font-weight: 800; letter-spacing: 1px; }
+.session-steps h3 { margin: 4px 0 6px; color: var(--d); }
+.session-steps p { margin: 0; color: var(--m); font-size: 13px; }
+.not-found { max-width: 800px; min-height: 62vh; margin: auto; padding: 150px 28px; text-align: center; }
+.not-found p:not(.eyebrow) { max-width: 440px; margin: 0 auto 25px; color: var(--m); }
+.mobile-enquire { position: fixed; z-index: 40; right: 16px; bottom: 16px; display: none; align-items: center; gap: 7px; padding: 12px 15px; border-radius: 99px; background: var(--d); box-shadow: 0 10px 24px rgba(22, 63, 66, .25); color: #fff; font: 700 13px var(--body-font, sans-serif); text-decoration: none; opacity: 0; transform: translateY(18px); transition: opacity .25s, transform .25s; }
+.photo::after { content: ''; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(10, 38, 40, .46)); pointer-events: none; }
+.photo span { z-index: 1; }
+.quote { position: relative; }
+.quote::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(9, 34, 36, .05), rgba(9, 34, 36, .25)); pointer-events: none; }
+.quote p { position: relative; z-index: 1; }
+@media (max-width: 900px) { .session-steps { margin: 0 24px 75px; padding: 40px 28px; } .session-steps > div:last-child { grid-template-columns: 1fr; gap: 8px; } .mobile-enquire--visible { display: flex; opacity: 1; transform: translateY(0); } }
+@media (max-width: 580px) { .hero h1 { font-size: 44px; line-height: 1.02; letter-spacing: -1.3px; } .intro h1 { font-size: 44px; } .hero-image::after, .photo::after, .round-img { content: ''; } .session-steps { margin: 0 16px 68px; padding: 34px 22px; } .session-steps h2 { font-size: 39px; } .session-steps article { padding-left: 18px; } .certificate-lightbox { padding: 14px; } }
