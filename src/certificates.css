@@ -145,6 +145,15 @@ footer .brand img { filter: brightness(0) invert(1); opacity: .94; }
 .contact-details a { width: max-content; color: var(--d); font-size: 14px; font-weight: 800; text-decoration: none; }
 .contact-details a:hover { color: var(--t); }
 
+/* Gallery: calm, consistent image rhythm instead of a variable masonry layout. */
+.gallery-grid,
+.gallery-grid.gallery-grid--expanded { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 245px; gap: 16px; }
+.gallery-grid.gallery-grid--expanded { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 225px; }
+.gallery-grid > div,
+.gallery-grid > div:nth-child(n) { grid-column: auto; grid-row: auto; min-width: 0; min-height: 0; height: 100%; }
+.gallery-item { height: 100%; border-radius: 3px; box-shadow: 0 10px 24px rgba(22, 63, 66, .08); }
+.gallery-item img { object-position: center; }
+
 @media (max-width: 900px) {
   .intro { padding-top: 58px; padding-bottom: 24px; }
   .section { padding-top: 62px; padding-bottom: 62px; }
@@ -154,6 +163,8 @@ footer .brand img { filter: brightness(0) invert(1); opacity: .94; }
   .credentials > div:last-child { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .credentials article { min-height: 132px; }
   .certificate-card--registry { grid-column: span 2; }
+  .gallery-grid,
+  .gallery-grid.gallery-grid--expanded { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 210px; gap: 12px; }
 }
 @media (max-width: 580px) {
   .intro { padding-top: 46px; padding-bottom: 18px; }
@@ -167,4 +178,6 @@ footer .brand img { filter: brightness(0) invert(1); opacity: .94; }
   .credentials article { min-height: 0; padding: 21px; }
   .certificate-card--registry { grid-column: span 1; }
   .certificate-card--registry > .certificate-open { min-height: 190px; padding: 10px; }
+  .gallery-grid,
+  .gallery-grid.gallery-grid--expanded { grid-auto-rows: 155px; gap: 9px; }
 }
