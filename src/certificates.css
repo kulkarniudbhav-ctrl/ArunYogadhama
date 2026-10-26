@@ -98,6 +98,7 @@
 @media (max-width: 580px) { .hero h1 { font-size: 44px; line-height: 1.02; letter-spacing: -1.3px; } .intro h1 { font-size: 44px; } .hero-image::after, .photo::after, .round-img { content: ''; } .session-steps { margin: 0 16px 68px; padding: 34px 22px; } .session-steps h2 { font-size: 39px; } .session-steps article { padding-left: 18px; } .certificate-lightbox { padding: 14px; } }
 
 /* Keep the certificate viewer independent from normal page stacking and viewport scroll. */
+footer .brand img { filter: brightness(0) invert(1); opacity: .94; }
 .app main:has(.certificate-lightbox) { z-index: 50 !important; }
 .certificate-lightbox { z-index: 100; overflow: hidden; padding: 16px; }
 .certificate-lightbox__content { display: grid; grid-template-rows: minmax(0, 1fr) auto; width: max-content; max-width: min(94vw, 920px); max-height: calc(100dvh - 32px); overflow: hidden; padding: 10px; }
