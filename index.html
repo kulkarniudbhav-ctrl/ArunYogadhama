@@ -4,16 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#163F42" />
-    <meta name="description" content="Yoga classes in Yelahanka, Bengaluru with certified instructor Arun Kulkarni. Explore personal, group, corporate, prenatal and postnatal yoga in person or online." />
+    <meta name="description" content="Personalised yoga classes with Arun Kulkarni: in-person sessions at students’ homes across Bengaluru and online yoga classes." />
     <meta name="robots" content="index,follow" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://arunyogadhama.in/" />
-    <meta property="og:title" content="ArunYogadhama | Yoga in Yelahanka" />
-    <meta property="og:description" content="Yoga classes in Yelahanka, Bengaluru with certified instructor Arun Kulkarni. In-person and online personal, group and specialised yoga sessions." />
+    <meta property="og:title" content="ArunYogadhama | Yoga Classes in Bengaluru" />
+    <meta property="og:description" content="Explore personal, group and specialised yoga classes with ArunYogadhama. Home-visit sessions across Bengaluru and online options." />
     <meta property="og:image" content="/og-cover.svg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="ArunYogadhama | Yoga in Yelahanka" />
-    <meta name="twitter:description" content="Yoga classes in Yelahanka, Bengaluru with Arun Kulkarni. In-person and online yoga sessions." />
+    <meta name="twitter:description" content="Personalised in-person yoga sessions at students’ homes across Bengaluru, plus online classes with Arun Kulkarni." />
     <meta name="twitter:image" content="/og-cover.svg" />
     <link rel="canonical" href="https://arunyogadhama.in/" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -23,20 +23,41 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "YogaStudio",
-        "name": "ArunYogadhama",
-        "url": "https://arunyogadhama.in/",
-        "image": "https://arunyogadhama.in/og-cover.svg",
-        "areaServed": ["Yelahanka", "Bengaluru", "Online"],
-        "description": "Yoga classes in Yelahanka, Bengaluru with certified instructor Arun Kulkarni. Personal, group, corporate, prenatal and postnatal yoga in person and online.",
-        "telephone": "+91 98860 25527",
-        "email": "arunkulkarni1947@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Yelahanka, Bengaluru",
-          "addressRegion": "Karnataka",
-          "addressCountry": "IN"
-        }
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://arunyogadhama.in/#organization",
+            "name": "ArunYogadhama",
+            "url": "https://arunyogadhama.in/",
+            "image": "https://arunyogadhama.in/og-cover.svg",
+            "description": "Personalised yoga instruction offering in-person sessions at students' homes across Bengaluru and online yoga classes.",
+            "telephone": "+91 98860 25527",
+            "email": "arunkulkarni1947@gmail.com",
+            "founder": {
+              "@type": "Person",
+              "name": "Arun Kulkarni",
+              "jobTitle": "Yoga Instructor"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://arunyogadhama.in/#yoga-classes",
+            "name": "Yoga classes by ArunYogadhama",
+            "serviceType": "Yoga instruction",
+            "provider": {
+              "@id": "https://arunyogadhama.in/#organization"
+            },
+            "areaServed": {
+              "@type": "City",
+              "name": "Bengaluru",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Karnataka"
+              }
+            },
+            "description": "Personal, group, corporate, prenatal and postnatal yoga instruction, with in-person sessions at students' homes across Bengaluru and online sessions."
+          }
+        ]
       }
     </script>
   </head>
