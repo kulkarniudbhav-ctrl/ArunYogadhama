@@ -1,8 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600;6..12,700;6..12,800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Marcellus&family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600;6..12,700;6..12,800&display=swap');
 
 :root {
   --body-font: 'Nunito Sans', Arial, sans-serif;
+  --heading-font: 'Marcellus', Georgia, serif;
   --quiet-serif: 'Cormorant Garamond', Georgia, serif;
+  --m: #4a605c;
 }
 
 body {
@@ -10,6 +12,53 @@ body {
   font-weight: 500;
   letter-spacing: .01em;
   line-height: 1.72;
+}
+
+.brand b {
+  font-family: var(--heading-font);
+  font-size: 23px;
+  font-weight: 400;
+  letter-spacing: .015em;
+  line-height: 1.15;
+}
+
+h1,
+h2 {
+  font-family: var(--heading-font);
+  font-weight: 400;
+  letter-spacing: -.01em;
+  word-spacing: .025em;
+  line-height: 1.14;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 4.1vw, 56px);
+  line-height: 1.12;
+  letter-spacing: -.012em;
+}
+
+.intro h1 {
+  font-size: clamp(38px, 4.3vw, 58px);
+  line-height: 1.12;
+}
+
+.heading h2,
+.section h2,
+.cta h2,
+.gallery-head h2,
+.session-steps h2,
+.credentials h2 {
+  font-size: clamp(32px, 3.2vw, 44px);
+  line-height: 1.16;
+  letter-spacing: -.01em;
+}
+
+.session-story h2,
+.global-credentials h2 {
+  font-size: clamp(30px, 2.9vw, 40px);
+  line-height: 1.18;
+  letter-spacing: -.008em;
 }
 
 nav a,
@@ -22,7 +71,6 @@ footer a,
 .text-link,
 .stats small,
 .credentials p,
-.credentials h3,
 .certificate-grid span,
 .certificate-grid figcaption a,
 .gallery-item span,
@@ -35,17 +83,82 @@ textarea {
 h3,
 .card h3,
 .principles h3,
-.credentials h3,
+.session-steps h3,
 .certificate-grid strong {
-  font-family: var(--quiet-serif);
-  font-size: 1.35em;
-  font-weight: 700;
-  letter-spacing: -.015em;
+  font-family: var(--heading-font);
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: .005em;
+  line-height: 1.3;
 }
 
-.quote p,
-.global-credentials h2 {
+.credentials h3 {
+  font-family: var(--heading-font);
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: .005em;
+  line-height: 1.32;
+}
+
+.quote p {
   font-family: var(--quiet-serif);
   font-weight: 600;
   letter-spacing: -.02em;
+}
+
+@media (max-width: 900px) {
+  .hero h1,
+  .intro h1,
+  h1 {
+    font-size: clamp(34px, 5.8vw, 46px);
+    line-height: 1.14;
+    letter-spacing: -.01em;
+  }
+
+  .heading h2,
+  .section h2,
+  .cta h2,
+  .gallery-head h2,
+  .session-story h2,
+  .session-steps h2,
+  .global-credentials h2,
+  .credentials h2,
+  h2 {
+    font-size: clamp(28px, 4.6vw, 38px);
+    line-height: 1.16;
+    letter-spacing: -.008em;
+  }
+}
+
+@media (max-width: 580px) {
+  .brand b {
+    font-size: 20px;
+  }
+
+  .hero h1,
+  .intro h1,
+  h1 {
+    font-size: clamp(31px, 8.2vw, 38px);
+    line-height: 1.15;
+    letter-spacing: -.008em;
+  }
+
+  .heading h2,
+  .section h2,
+  .cta h2,
+  .gallery-head h2,
+  .session-story h2,
+  .session-steps h2,
+  .global-credentials h2,
+  .credentials h2,
+  h2 {
+    font-size: clamp(26px, 6.8vw, 33px);
+    line-height: 1.18;
+    letter-spacing: -.005em;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid var(--g);
+  outline-offset: 4px;
 }
